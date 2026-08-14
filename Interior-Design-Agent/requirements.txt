@@ -1,0 +1,13 @@
+streamlit>=1.36
+langchain>=0.2
+langchain-google-genai>=2.0
+langchain-core>=0.2
+chromadb>=0.5
+sentence-transformers>=3.0
+open-clip-torch>=2.24
+torch>=2.2
+pillow>=10.3
+opencv-python-headless>=4.9
+pandas>=2.2
+numpy>=1.26
+python-dotenv>=1.0

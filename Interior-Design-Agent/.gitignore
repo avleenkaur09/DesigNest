@@ -1,0 +1,16 @@
+# Environment
+venv/
+.venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Generated index (rebuild with: python vector_store.py)
+chroma_db/*
+!chroma_db/.gitkeep
+
+# OS
+.DS_Store
